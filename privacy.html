@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>StrideMirror — Privacy Policy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <p style="margin-bottom:24px"><a href="index.html">&larr; Back to StrideMirror</a></p>
+
+    <h1>Privacy Policy</h1>
+    <p style="color:var(--text-secondary)">Last updated: 2026-05-09</p>
+
+    <section>
+      <h2>The short version</h2>
+      <p>
+        StrideMirror does not collect, store, transmit, or share any of your data.
+        Everything happens on your iPhone.
+      </p>
+    </section>
+
+    <section>
+      <h2>What we collect</h2>
+      <p><b>Nothing.</b> StrideMirror has no servers, no accounts, no analytics, and no
+      advertising or tracking SDKs. There is no backend that we (or anyone else) can
+      query for your data.</p>
+    </section>
+
+    <section>
+      <h2>What stays on your device</h2>
+      <ul>
+        <li><b>Videos you record or pick:</b> stored only in your iPhone's app
+        sandbox (not in iCloud, not on our servers). Used solely as input to the
+        on-device pose detection step. You can delete history records at any time.</li>
+        <li><b>Walking metrics and history:</b> the numbers extracted from your video
+        (cadence, stride times, etc.) are saved in the app's local database
+        (Apple's SwiftData) so the History tab can show them later. They never leave
+        your device.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>System permissions we request</h2>
+      <ul>
+        <li><b>Camera</b> — to record a walking clip in-app. Footage is processed
+        locally and never transmitted.</li>
+        <li><b>Microphone</b> — captured automatically by iOS when video is recorded;
+        StrideMirror does not analyze audio.</li>
+        <li><b>Photo Library</b> — to let you pick an existing video for analysis.
+        We only read the file you select; we do not browse, scan, or upload your
+        library.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Third-party services</h2>
+      <p>None. StrideMirror does not integrate with any third-party SDK that
+      collects user data, analytics provider, or advertising network.</p>
+      <p>The app uses Apple's <b>Vision</b> and <b>AVFoundation</b> frameworks for
+      on-device pose detection and video processing. These are part of iOS itself
+      and run entirely on your device.</p>
+    </section>
+
+    <section>
+      <h2>Children's privacy</h2>
+      <p>StrideMirror is suitable for general audiences and does not knowingly
+      collect any data about children or anyone else.</p>
+    </section>
+
+    <section>
+      <h2>Not a medical device</h2>
+      <p>StrideMirror is a personal-observation tool only. It is not a medical
+      device and is not intended to diagnose, treat, or prevent any disease or
+      condition. If you have a health concern, please consult a licensed
+      healthcare professional.</p>
+    </section>
+
+    <section>
+      <h2>Changes to this policy</h2>
+      <p>If this policy changes in any meaningful way, we will update the "Last
+      updated" date above and, if practical, surface a notice in the app.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about this policy? Email
+      <a href="mailto:hello@stridemirror.app">hello@stridemirror.app</a>.</p>
+    </section>
+
+    <footer>
+      <p>&copy; <span id="year"></span> StrideMirror.</p>
+    </footer>
+  </main>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

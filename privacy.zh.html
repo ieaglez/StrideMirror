@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>步态镜 — 隐私政策</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <p style="margin-bottom:24px"><a href="index.html">&larr; 返回首页</a></p>
+
+    <h1>隐私政策</h1>
+    <p style="color:var(--text-secondary)">最后更新：2026-05-09</p>
+
+    <section>
+      <h2>简短版</h2>
+      <p>
+        步态镜（StrideMirror）不收集、不存储、不传输、不分享你的任何数据。
+        所有处理都在你的 iPhone 本机进行。
+      </p>
+    </section>
+
+    <section>
+      <h2>我们收集什么</h2>
+      <p><b>什么都不收集。</b>步态镜没有服务器、没有账号系统、没有数据分析、
+      没有广告或追踪 SDK。我们（或其他任何人）都没有可以查询你数据的后端。</p>
+    </section>
+
+    <section>
+      <h2>本机存储的内容</h2>
+      <ul>
+        <li><b>你录制或选择的视频：</b>仅存放在 iPhone 的应用沙盒中（不在 iCloud
+        中，也不在我们的服务器上），仅用作端上姿态识别的输入。你可以随时删除
+        历史记录。</li>
+        <li><b>步态参数和历史：</b>从你视频中提取出的数字（步频、步态周期等）会
+        保存在应用的本地数据库（Apple SwiftData）里，供「历史」页查看。
+        它们不会离开你的设备。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>系统权限</h2>
+      <ul>
+        <li><b>相机</b> —— 用于在 App 内拍摄行走视频。视频在本机处理，不会上传。</li>
+        <li><b>麦克风</b> —— iOS 录制视频时会自动采集音频；步态镜不分析音频数据。</li>
+        <li><b>相册</b> —— 用于让你从相册中选择视频。我们只读取你选中的那个文件，
+        不会浏览、扫描或上传你的相册。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>第三方服务</h2>
+      <p>无。步态镜不集成任何收集用户数据的第三方 SDK、数据分析服务或广告网络。</p>
+      <p>App 使用 Apple 的 <b>Vision</b> 与 <b>AVFoundation</b> 框架进行端上姿态识别
+      和视频处理。这些是 iOS 系统本身的一部分，完全在你的设备上运行。</p>
+    </section>
+
+    <section>
+      <h2>儿童隐私</h2>
+      <p>步态镜面向一般用户，不会有意收集任何儿童或其他用户的数据。</p>
+    </section>
+
+    <section>
+      <h2>本应用不是医疗设备</h2>
+      <p>步态镜仅是一款个人观察工具，不是医疗设备，也不用于诊断、治疗或预防
+      任何疾病。如果你对自己的健康或行走有任何疑虑，请咨询执业医师。</p>
+    </section>
+
+    <section>
+      <h2>政策变更</h2>
+      <p>如本政策有重要变更，我们会更新顶部的"最后更新"日期，并在合适的情况下
+      在应用内提示。</p>
+    </section>
+
+    <section>
+      <h2>联系</h2>
+      <p>如对本政策有任何疑问，请发送邮件至
+      <a href="mailto:hello@stridemirror.app">hello@stridemirror.app</a>。</p>
+    </section>
+
+    <footer>
+      <p>&copy; <span id="year"></span> StrideMirror.</p>
+    </footer>
+  </main>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

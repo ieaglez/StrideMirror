@@ -111,3 +111,54 @@ footer {
   font-size: 13px;
   margin-top: 32px;
 }
+footer a { color: var(--accent); text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+
+/* Support / FAQ section */
+.support {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px 22px;
+  margin-top: 28px;
+}
+.support h2 { margin-top: 0; }
+.support h3 {
+  margin-top: 22px;
+  margin-bottom: 10px;
+  font-size: 17px;
+}
+.support .contact {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+.support .contact a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+.support .contact a:hover { text-decoration: underline; }
+.support .contact-note {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-top: 0;
+}
+.faq {
+  margin: 0;
+  padding: 0;
+}
+.faq dt {
+  font-weight: 600;
+  margin-top: 16px;
+  color: var(--text);
+}
+.faq dd {
+  margin: 6px 0 0 0;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.55;
+}
+.faq dd a {
+  color: var(--accent);
+  text-decoration: underline;
+}

@@ -39,14 +39,78 @@
       </p>
     </section>
 
+    <section class="support" id="support">
+      <h2>Support &amp; help</h2>
+      <p>
+        Need help, found a bug, or have a question about how StrideMirror reads your walk?
+        We'd love to hear from you.
+      </p>
+      <p class="contact">
+        <b>Email:</b>
+        <a href="mailto:hello@stridemirror.app?subject=StrideMirror%20support">hello@stridemirror.app</a>
+      </p>
+      <p class="contact-note">
+        We're a small team and answer every message — usually within 1–2 business days.
+        Please tell us your device model, iOS version, and a short description of what's
+        happening; if relevant, a screenshot helps.
+      </p>
+
+      <h3>Frequently asked</h3>
+      <dl class="faq">
+        <dt>How do I record a good walking clip?</dt>
+        <dd>
+          Prop your phone about 3 meters away, ideally from your side, and walk past it
+          for 10–30 seconds in good light. Wear fitted clothing so your hips and knees are
+          visible. Keep the full body in frame.
+        </dd>
+
+        <dt>What does the score (0–4) mean?</dt>
+        <dd>
+          It's a personal observation note about how steady your walk looks across
+          several measurements (cadence, stride-time variability, symmetry, posture).
+          0 means rhythm looks consistent; 4 means several measurements are outside
+          common ranges and a chat with a clinician may be worthwhile. It is <b>not a
+          diagnosis</b>; see the References section in the app for sources.
+        </dd>
+
+        <dt>Does StrideMirror upload my videos or any data?</dt>
+        <dd>
+          No. The app has no backend, no account, and no analytics. All processing happens
+          on your iPhone. Your videos stay in your photo library and your walking history
+          lives only in this app on your phone. See our
+          <a href="privacy.html">privacy policy</a> for details.
+        </dd>
+
+        <dt>The Simulator says pose detection isn't available — why?</dt>
+        <dd>
+          Apple's Vision body-pose model only ships on real iOS devices, not the iOS
+          Simulator. Please run StrideMirror on a real iPhone or iPad.
+        </dd>
+
+        <dt>How can I delete a walking record?</dt>
+        <dd>
+          Go to the History tab and swipe left on the record. The data is removed
+          immediately and permanently from your device.
+        </dd>
+
+        <dt>Can I use this for someone else's walking?</dt>
+        <dd>
+          Yes — the app works on any single person walking in the clip. We just ask that
+          you have the person's permission before recording them.
+        </dd>
+      </dl>
+    </section>
+
     <section class="links">
+      <a href="#support">Support</a>
+      <span class="sep">·</span>
       <a href="privacy.html">Privacy policy</a>
       <span class="sep">·</span>
       <a href="privacy.zh.html">隐私政策（中文）</a>
     </section>
 
     <footer>
-      <p>&copy; <span id="year"></span> StrideMirror. Free, made with care.</p>
+      <p>&copy; <span id="year"></span> StrideMirror. Free, made with care. Questions: <a href="mailto:hello@stridemirror.app">hello@stridemirror.app</a></p>
     </footer>
   </main>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
